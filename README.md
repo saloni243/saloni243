@@ -18,29 +18,22 @@
 
 ---
 
-# 💫 About Me
+# About Me
 
 <img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-🎓 Computer Science Student
-
-💻 Full Stack MERN Developer
-
-🤖 Passionate about Machine Learning
-
-⚡ Strong in Java & DSA
-
-🚀 Currently Building **EcoTrackAI**
-
-📚 Learning **Android Developement**
-
-🎯 Preparing for Software Engineer Roles
-
-🌱 Exploring new things everyday.
+- Computer Science Student
+- Full Stack MERN Developer
+- Passionate about Machine Learning
+- Strong in Java & DSA
+- Currently Building **EcoTrackAI**
+- Learning **Android Development**
+- Preparing for Software Engineer Roles
+- Exploring new things every day.
 
 ---
 
-# 🚀 Tech Stack
+# Tech Stack
 
 ## Languages
 
@@ -76,21 +69,17 @@
 
 ---
 
-# 🚀 Current Focus
+# Current Focus
 
-✔ Building **EcoTrackAI**
-
-✔ MERN Projects
-
-✔ Java DSA
-
-✔ Backend Development
-
-✔ REST APIs
+- Building **EcoTrackAI**
+- MERN Projects
+- Java DSA
+- Backend Development
+- REST APIs
 
 ---
 
-# 📊 GitHub Analytics
+# GitHub Analytics
 
 <div align="center">
 
@@ -110,13 +99,13 @@
 
 ---
 
-# 📈 Contribution Graph
+# Contribution Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saloni243&theme=tokyo-night&hide_border=true"/>
 
 ---
 
-# 🏆 GitHub Trophies
+# GitHub Trophies
 
 <div align="center">
 
@@ -126,18 +115,16 @@
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-| Project | Description |
-|----------|-------------|
-| 🌍 **EcoTrackAI** | AI Powered Carbon Footprint Tracking Platform |
-| 🔐 **Authentication System** | JWT Authentication + RBAC |
-| 📊 **Dashboard Analytics** | MERN Dashboard with Charts |
-| 💼 **Portfolio Website** | Personal Developer Portfolio |
+- **EcoTrackAI** – AI Powered Carbon Footprint Tracking Platform
+- **Authentication System** – JWT Authentication + RBAC
+- **Dashboard Analytics** – MERN Dashboard with Charts
+- **Portfolio Website** – Personal Developer Portfolio
 
 ---
 
-# 💻 Coding Profiles
+# Coding Profiles
 
 <div align="center">
 
@@ -157,7 +144,7 @@
 
 ---
 
-# 🌐 Connect With Me
+# Connect With Me
 
 <div align="center">
 
@@ -165,7 +152,7 @@
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="salonirajput2403@gmail.com">
+<a href="mailto:salonirajput2403@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
@@ -179,7 +166,7 @@
 
 <div align="center">
 
-# 💙 Thanks for visiting my profile!
+# Thanks for visiting my profile!!!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=120&section=footer"/>
 
