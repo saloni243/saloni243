@@ -105,16 +105,6 @@
 
 ---
 
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Saloni243&theme=tokyonight&no-frame=true&margin-w=15&row=1"/>
-
-</div>
-
----
-
 # Featured Projects
 
 - **EcoTrackAI** – AI Powered Carbon Footprint Tracking Platform
