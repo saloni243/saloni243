@@ -20,7 +20,6 @@
 
 # About Me
 
-<img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
 - Computer Science Student
 - Full Stack MERN Developer
@@ -71,7 +70,7 @@
 
 # Current Focus
 
-- Building **EcoTrackAI**
+
 - MERN Projects
 - Java DSA
 - Backend Development
@@ -118,17 +117,14 @@
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/zghLK8QAeS/">
 <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-darkgreen?style=for-the-badge&logo=geeksforgeeks"/>
+<img src="https://www.geeksforgeeks.org/profile/saloniraj6pyw"/>
 </a>
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-green?style=for-the-badge&logo=hackerrank"/>
-</a>
 
 </div>
 
