@@ -26,7 +26,6 @@
 - Passionate about Machine Learning
 - Strong in Java & DSA
 - Currently Building **EcoTrackAI**
-- Learning **Android Development**
 - Preparing for Software Engineer Roles
 - Exploring new things every day.
 
