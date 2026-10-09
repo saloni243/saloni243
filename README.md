@@ -25,7 +25,7 @@
 - Full Stack MERN Developer
 - Passionate about Machine Learning
 - Strong in Java & DSA
-- Currently Building **EcoTrackAI**
+- Currently Build "CampusConnect"
 - Preparing for Software Engineer Roles
 - Exploring new things every day.
 
